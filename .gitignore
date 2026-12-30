@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.DS_Store
+*.blend1
+*.gcode
+.env*
+# rebuilt by cad/build.py, only used to make the Blender scene
+out/render/
+# automatic safety copy of an open Blender window
+archive/window_before_studio.blend
