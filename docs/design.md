@@ -13,6 +13,7 @@ Z comes out of the face. Lines marked `MEASURE` depend on the part you bought.
 | `cad/make_blend.py` | builds the Blender scene |
 | `cad/look.py` | materials, lights, camera |
 | `cad/render.py` | renders the pictures |
+| `cad/render_v1.py` | renders the archived first version with the same look |
 
 `out/recorder.blend` is overwritten by `make_blend.py`. Save your own Blender edits under another name.
 

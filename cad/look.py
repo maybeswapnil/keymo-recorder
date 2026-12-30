@@ -135,7 +135,9 @@ def studio(sc, target):
     me.materials.append(grain(principled("studio paper", (.86, .85, .83), 0, .85), 1800, .015))
     col.objects.link(bd)
     # no hot spot on the paper, no softbox mirrored in the black glass
-    for light, o in ((rim, bd), (overhead, bpy.data.objects["screen_lens"])):
+    for light, o in ((rim, bd), (overhead, bpy.data.objects.get("screen_lens"))):
+        if o is None:                       # v1 has no black glass
+            continue
         skip = bpy.data.collections.new(light.name + " skips")
         skip.objects.link(o)
         light.light_linking.receiver_collection = skip
